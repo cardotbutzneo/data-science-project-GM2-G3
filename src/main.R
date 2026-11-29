@@ -7,7 +7,7 @@ SAVE_PLOTS = TRUE # mettre en FALSE si vous ne voulez pas sauvegarder les graphi
 ### Etapes 1: lire les données
 
 graphics.off() # on ferme toutes les anciennes sessions de graphique pour eviter les erreurs
-dataset = read.table(FILE, header = T, sep = ",", dec = ".")
+dataset = read.table(FILE, header = T, sep = ",", dec = ".", na.strings = c("", "NA"))
 
 # Construction de la fenetre glissante des 200 observations
 set.seed(SEED) # important si on veut de la reproductibilité pour les tirages
@@ -51,13 +51,13 @@ valeurs_aberantes = apply( # matrice de boleen (True / False)
 source("src/statistiques.R")
 source("src/graphique.R")
 
-  statistique = list(
+statistique = list(
   quartiles = as.list(quartiles),
   moyenne = as.list(moyennes),
   mediane = as.list(medianes),
   variance = as.list(variances),
-  ecart_type = as.list(ecarts_types),
-  valeurs_aberrantes = as.list(as.data.frame(valeurs_aberantes))
+  ecart_type = as.list(ecarts_types)
+  #valeurs_aberrantes = as.list(as.data.frame(valeurs_aberantes))
 )
 
   
