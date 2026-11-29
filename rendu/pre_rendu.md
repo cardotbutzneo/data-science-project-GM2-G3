@@ -9,11 +9,17 @@ Ce dataset traite de la performance d'un groupe d'étudiant (6.607 observations)
 
 Nous nous interesserons uniquement a celles-là
 
-Variables quantitatives - Exam_Scores : le score obtenu - Previous_Score
+Variables quantitatives 
+- Exam_Scores : le score obtenu 
+- Previous_Score : le score obtenu précédement 
+- Hours_Studied : le nombre d'heure étudiée 
+- Attendance : pourcentage de présence 
+- Tutoring_Sessions : nombre de séances prise (0 à 5)
 
-:   le score obtenu précédement - Hours_Studied : le nombre d'heure étudiée - Attendance : pourcentage de présence - Tutoring_Sessions : nombre de séances prise (0 à 5)
-
-Variables qualitatives (ordinales) - Family_Income : le niveau de richesse de la famille (Low, Medium, High) - Parental_Involvement : le niveau d'investissement de la famille (Low, Medium, High) - Access_to_Ressorces : acces aux ressources (Low, Medium, High)
+Variables qualitatives (ordinales) 
+- Family_Income : le niveau de richesse de la famille (Low, Medium, High) 
+- Parental_Involvement : le niveau d'investissement de la famille (Low, Medium, High) 
+- Access_to_Ressorces : acces aux ressources (Low, Medium, High)
 
 **Récapitulatif**\
 Statistiques calculées sur un échantillon de 200 observations tirées au hasard (seed = 42).
