@@ -2,7 +2,7 @@ FILE = "dataset/StudentPerformanceFactors.csv" # a modifier en fonction de votre
 MAX_OBSERVATION = 200
 SEED = 42
 SAVE_DIR = "plots" # Dossier de sauvegarde des graphiques
-SAVE_PLOTS = TRUE # mettre en FALSE si vous ne voulez pas sauvegarder les graphiques
+SAVE_PLOTS = FALSE # mettre en FALSE si vous ne voulez pas sauvegarder les graphiques
 
 ### Etapes 1: lire les données
 
@@ -50,14 +50,7 @@ valeurs_aberantes = apply( # matrice de boleen (True / False)
 
 source("src/statistiques.R")
 source("src/graphique.R")
-
-statistique = list(
-  quartiles = as.list(quartiles),
-  moyenne = as.list(moyennes),
-  mediane = as.list(medianes),
-  variance = as.list(variances),
-  ecart_type = as.list(ecarts_types)
-  #valeurs_aberrantes = as.list(as.data.frame(valeurs_aberantes))
-)
-
-  
+source("src/bivariee_socia_sixtine.R")
+source("src/Analyse_bivariee_investissement.R")
+source("src/alix.main.R")
+source("src/acpMarie.R")
