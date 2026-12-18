@@ -16,7 +16,7 @@ ACP <- PCA(observations[, vars_a_etudier], scale.unit = TRUE, ncp = 4, graph = T
 ACP$eig
 
 # Tracer le diagramme des pourcentages de variance par axe (éboulis des valeurs propres)
-barplot(ACP$eig[, 2], main = "Pourcentage de variance par axe", ylab = "Pourcentage (%)", col = "darkorchid1")
+barplot(ACP$eig[, 2], main = "Pourcentage de variance par axe", ylab = "Pourcentage (%)", col = c("#E3A15C", "#7FA7CF", "#2F5F8F"))
 
 # Afficher pourcentage de la representation (projection) d'une variable sur les axes principaux
 round(ACP$var$cos2, 3)
